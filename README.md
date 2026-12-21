@@ -1,5 +1,8 @@
 # 🐾 Mini-Companion
 
+> **⚠️ No longer maintained.** Version 1.0.2 is the last release. There will be no further updates or support, so the
+> addon may stop working after a future World of Warcraft patch. You are welcome to fork it under the MIT license.
+
 **Mini-Companion** is a lightweight World of Warcraft addon that keeps your chosen companion pet summoned. Pick a pet once, and the addon makes sure it stays out with you while you adventure.
 
 Inspired by an old WeakAura that re-summoned your pet whenever you started moving — rebuilt as a proper addon with a clean way to choose your pet directly from the Pet Journal.
