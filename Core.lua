@@ -116,6 +116,10 @@ SlashCmdList["MINICOMPANION"] = function(msg)
         else
             print("|cff66ccffMini-Companion|r: no permanent pet set.")
         end
+        if Rematch then
+            print("|cff66ccffMini-Companion|r: Rematch menu entry = "
+                .. (MiniCompanion._rematchShowHooked and "hooked" or "|cffff4040missing|r"))
+        end
     else
         print("|cff66ccffMini-Companion|r: /mc status | /mc clear")
         print("Keep a pet out: right-click a pet in Rematch -> 'Keep Out Permanently'")
